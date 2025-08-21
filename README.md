@@ -1,1 +1,1 @@
-# assistente-juridico-backend
+# assistente-juridico-frontend
